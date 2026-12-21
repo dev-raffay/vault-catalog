@@ -1,0 +1,40 @@
+{
+ "generatedAt": "2026-12-17",
+ "gpuCount": 472,
+ "cpuCount": 2741,
+ "anchors": {
+  "gpu": "GeForce GTX 1060 6GB = 100",
+  "cpu": "Intel Core i5-8400 = 100",
+  "cpuMarkI5_8400": 9235,
+  "cpuSingleThreadI5_8400": 2363,
+  "gtx1060G3D": 10007,
+  "gtx1060Predicted1440pFps": 20.8
+ },
+ "gpuMethods": {
+  "tomshardware": 50,
+  "passmark-fit": 417,
+  "fallback": 5
+ },
+ "cpuMethods": {
+  "tomshardware": 29,
+  "passmark-single-thread": 2662,
+  "fallback": 50
+ },
+ "fit": {
+  "pairs": 48,
+  "A": 0.000029,
+  "B": 1.4628,
+  "r2": 0.909
+ },
+ "cpuGamingScale": {
+  "pairs": 29,
+  "factor": 2.482
+ },
+ "sources": {
+  "gpuMeasured": "Tom's Hardware GPU Benchmarks Hierarchy (raster, 1440p Ultra, geometric mean of 11 games, updated Nov 18, 2026)",
+  "gpuExtended": "PassMark G3D Mark (videocardbenchmark.net) mapped to the 1440p FPS scale with a log-log fit on the overlapping GPUs: FPS = 0.000029 x G3D^1.4628",
+  "gpuVram": "PassMark GPU database pages (Max Memory Size); existing entries keep their earlier curated VRAM values",
+  "cpuMeasured": "Tom's Hardware CPU Benchmarks Hierarchy (1080p gaming score, RTX 5090, geometric mean of 17 games, updated Nov 2026); gaming % x 2.4820 = score",
+  "cpu": "PassMark Single Thread rating (cpubenchmark.net/single-thread) scaled so Core i5-8400 = 100"
+ }
+}

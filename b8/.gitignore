@@ -1,0 +1,7 @@
+node_modules
+dist
+*.tsbuildinfo
+scripts/cache/
+release/
+*.zip
+shot-*.png
